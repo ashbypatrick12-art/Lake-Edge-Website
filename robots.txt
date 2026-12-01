@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lake-edge-airbnb-and-guest-house-jghhmq.freebuff.site/sitemap.xml
