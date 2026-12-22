@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lakeedgemunyonyo.com/sitemap.xml
+Sitemap: https://www.lakeedgemunyonyo.com/sitemap.xml
